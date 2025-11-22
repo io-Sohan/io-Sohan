@@ -77,7 +77,7 @@ Reusable components + routing + API fetching.
 ---
 
 ## 📫 Contact Me  
-- 📧 Email: **your-email@example.com**  
+- 📧 Email: **mdasadullahsohan@gmail.com**  
 - 🌐 Fiverr: **hossain__sohan**  
 - 🧑‍💻 Portfolio: *Add your link here*  
 - 🐦 Facebook/LinkedIn: *Optional*
