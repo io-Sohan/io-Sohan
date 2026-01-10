@@ -56,7 +56,6 @@ Basic CRUD + Validation + Blade + MySQL.
 Reusable components + routing + API fetching.  
 ➡️ *Add your repo link here*
 
-> 💡 Tip: এগুলো GitHub প্রোফাইলে "Pinned" করে রাখো।
 
 ---
 
